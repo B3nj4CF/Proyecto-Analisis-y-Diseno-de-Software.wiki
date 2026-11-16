@@ -8,4 +8,4 @@
 * [Prototipo](https://github.com/B3nj4CF/Proyecto-Analisis-y-Diseno-de-Software/wiki/Prototipo)
 * [Servicios](https://github.com/B3nj4CF/Proyecto-Analisis-y-Diseno-de-Software/wiki/Servicios)
 * [Cierre del proyecto](url)
-* [Registro de observaciones](url)
+* [Registro de observaciones](https://github.com/B3nj4CF/Proyecto-Analisis-y-Diseno-de-Software/wiki/Registro-de-observaciones)
