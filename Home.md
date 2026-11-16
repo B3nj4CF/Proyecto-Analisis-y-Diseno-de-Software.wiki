@@ -8,7 +8,7 @@
 * [Roles de usuario](https://github.com/B3nj4CF/Proyecto-Analisis-y-Diseno-de-Software/wiki/Roles-de-usuario)
 * [Funcionalidades](https://github.com/B3nj4CF/Proyecto-Analisis-y-Diseno-de-Software/wiki/Funcionalidades)
 * [Historias de usuario](https://github.com/B3nj4CF/Proyecto-Analisis-y-Diseno-de-Software/wiki/Historias-de-usuario-y-Priorizaci%C3%B3n)
-* [Priorización](url)
+* [Priorización](https://github.com/B3nj4CF/Proyecto-Analisis-y-Diseno-de-Software/wiki/Priorizaci%C3%B3n)
 * [Diagramas de comportamiento](https://github.com/B3nj4CF/Proyecto-Analisis-y-Diseno-de-Software/wiki/Diagramas-de-comportamiento)
 
 
