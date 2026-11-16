@@ -1,5 +1,3 @@
-<html>
-<body>
 <!--StartFragment--><h1>Prototipo - Hito 3</h1>
 <h2><strong>Mapeo de Vistas (Frontend)</strong></h2>
 <p>El desarrollo de las interfaces se realizó en <strong>React</strong>, utilizando <strong>Tailwind CSS</strong> para los estilos y componentes visuales.</p>
