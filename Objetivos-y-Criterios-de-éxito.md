@@ -1,5 +1,3 @@
-# **Objetivos y Criterios de éxito**
-
 ## Objetivo 1: Poder administrar el flujo cronológico y académico de las memorias
 
 Centralizar y gestionar las distintas fases del proceso de memoria para los estudiantes de informática.
