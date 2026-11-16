@@ -1,0 +1,12 @@
+
+Rol | Responsabilidades / necesidades | Principales interacciones | Sustento | Actor relacionado
+-- | -- | -- | -- | --
+Memorista | Necesita registrar la información de su tema de memoria y enviar sus avances a lo largo de los dos semestres. | Registra la propuesta inicial, sube los entregables (resumen, estado del arte, validación) y revisa el estado de sus revisiones. | Entrevista: El estudiante debe llenar una ficha de registro, proponer objetivos específicos, presentar plan de trabajo y desarrollar el proyecto en 600 horas. | Memorista
+Profesor Guía | Necesita hacer seguimiento al trabajo de su alumno, evaluar los entregables y certificar que cumple los requisitos. | Visualiza los documentos subidos, emite retroalimentación basada en rúbricas, registra su aprobación y da el visto bueno final. | Entrevista: El guía dirige al estudiante, evalúa si la propuesta cumple la rúbrica y autoriza que está en condiciones de dar el examen. | Profesor Guía
+Co-guía / Mentor | Necesita colaborar en la supervisión técnica del proyecto desde la perspectiva de otra especialidad o desde una empresa externa. | Revisa entregables específicos y emite comentarios o retroalimentación sobre su área técnica. | Entrevista: Participan en proyectos de empresas (mentores) o programas multidisciplinarios (co-guías). | Co-guía / Mentor
+Jefe de Carrera | Necesita asegurar que el proceso cumpla con la normativa y autorizar el inicio y cierre del ciclo. | Consulta el estado general de los procesos y emite la firma/validación final en el sistema para cerrar etapas. | Entrevista: Supervisa que los procesos inicien y terminen, y es quien debe "poner la firma" final para la propuesta. | Jefe de Carrera
+Correferente | Necesita acceder al documento final de la memoria para prepararse para el examen de título. | Lee y evalúa el trabajo escrito final y registra su calificación/observaciones previas a la defensa. | Entrevista: Se convoca al final para que lea la memoria, la analice y participe en la comisión del examen. | Correferente
+Secretarías | Necesitan monitorear el avance administrativo de los alumnos para gestionar procesos externos. | Consultan el estado de los alumnos y generan reportes consolidados del proceso. | Entrevista: Manejan la información administrativa y de reglamentación de los estudiantes. | Secretarías
+
+
+<p><strong>Justificación:</strong> Todos los roles identificados se desprenden directamente de los actores validados en el Hito 1 y representan las distintas perspectivas de uso mencionadas por el cliente para el sistema de gestión.</p>
