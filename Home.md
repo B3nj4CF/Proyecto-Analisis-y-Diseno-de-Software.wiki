@@ -19,7 +19,7 @@
 * [Servicios](https://github.com/B3nj4CF/Proyecto-Analisis-y-Diseno-de-Software/wiki/Servicios)
 
 ## Hito 5
-* [Cierre del proyecto](url)
+* [Cierre del proyecto](https://github.com/B3nj4CF/Proyecto-Analisis-y-Diseno-de-Software/wiki/Cierre-del-Proyecto)
 
 ## Observaciones
 * [Registro de observaciones](https://github.com/B3nj4CF/Proyecto-Analisis-y-Diseno-de-Software/wiki/Registro-de-observaciones)
